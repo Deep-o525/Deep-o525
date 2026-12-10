@@ -33,12 +33,13 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
 <h2 align="center">📊 GitHub Stats & Activity</h2>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=Deep-o525&theme=midnight" width="90%" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=Deep-o525&show_icons=true&theme=tokyo night&hide_border=true" width="95%" />
 </p>
 
 <p align="center">
-  <img src="https://ghstats.dev/api/langs?username=Deep-o525&theme=midnight&layout=bar" width="90%" alt="Most Used Languages">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deep-o525&layout=compact&theme=tokyonight&hide_border=true" width="95%" />
 </p>
+
 
 🚀 Featured Project
 
