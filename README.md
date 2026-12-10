@@ -4,6 +4,11 @@ Hey, I'm Deep Chauhan 👋
 </p>
   IT Student | Developer | Problem Solver
 </h3>
+<p align="center">
+  <img src="./file_00000000b14c8207b66398487857db68.png"
+       width="100%"
+       alt="Deep coding in VS Code">
+</p>
 IT Student | Aspiring Full Stack Developer
 
 I'm an IT student in Pune. I write C and C++, practise Data Structures and Algorithms, and I'm learning to build for the web.
