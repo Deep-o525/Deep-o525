@@ -1,11 +1,7 @@
 Hey, I'm Deep Chauhan 👋
-<h1 align="center">Hi 👋, I'm Deep Chauhan</h1>
-
 <p align="center">
-  <img src="./deep_chauhan_dc_triangle.gif" width="300">
+  <img src="./deep_chauhan_dc_triangle-2.gif" width="300" alt="Deep Chauhan DC Logo">
 </p>
-
-<h3 align="center">
   IT Student | Developer | Problem Solver
 </h3>
 IT Student | Aspiring Full Stack Developer
