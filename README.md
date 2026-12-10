@@ -30,6 +30,16 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
 
 ---
 
+<h2 align="center">📊 GitHub Stats & Activity</h2>
+
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=Deep-o525&theme=midnight" width="90%" alt="GitHub Stats">
+</p>
+
+<p align="center">
+  <img src="https://ghstats.dev/api/langs?username=Deep-o525&theme=midnight&layout=bar" width="90%" alt="Most Used Languages">
+</p>
+
 🚀 Featured Project
 
 My Developer Portfolio
