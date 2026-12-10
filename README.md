@@ -1,5 +1,13 @@
 Hey, I'm Deep Chauhan 👋
+<h1 align="center">Hi 👋, I'm Deep Chauhan</h1>
 
+<p align="center">
+  <img src="./deep_chauhan_dc_triangle.gif" width="300">
+</p>
+
+<h3 align="center">
+  IT Student | Developer | Problem Solver
+</h3>
 IT Student | Aspiring Full Stack Developer
 
 I'm an IT student in Pune. I write C and C++, practise Data Structures and Algorithms, and I'm learning to build for the web.
