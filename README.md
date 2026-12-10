@@ -29,7 +29,6 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
 </p>
 
 ---
-
 <h2 align="center">📊 GitHub Stats & Activity</h2>
 
 <p align="center">
@@ -39,7 +38,6 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deep-o525&layout=compact&theme=tokyonight&hide_border=true" width="95%" />
 </p>
-
 
 🚀 Featured Project
 
