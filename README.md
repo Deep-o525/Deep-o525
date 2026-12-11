@@ -60,6 +60,14 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
 
 ---
 
+<h3 align="center">🐍 My Contribution Snake</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/output/github-contribution-grid-snake.svg"
+       alt="GitHub Contribution Snake">
+</p>
+
+
 <h2>🚀 Featured Project</h2>
 
 <h3>🌐 Developer Portfolio</h3>
