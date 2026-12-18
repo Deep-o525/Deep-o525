@@ -1,11 +1,10 @@
-
 <h1 align="center">Hey, I'm Deep Chauhan 👋</h1>
 
 <p align="center">
   <img src="./deep_chauhan_dc_triangle-2.gif" width="300" alt="Deep Chauhan DC Logo">
 </p>
 
-<h3 align="center">IT Student | Developer | Problem Solver</h3>
+<h3 align="center">IT Student | Aspiring Software Engineer</h3>
 
 <p align="center">
   <img src="./file_00000000b14c8207b66398487857db68.png"
@@ -15,13 +14,13 @@
 
 <h2>👨‍💻 About Me</h2>
 
-I'm an IT student in Pune. I write C and C++, practise Data Structures and Algorithms, and I'm learning to build for the web.
+I'm an IT student interested in software engineering, programming and problem solving. I work with C and C++, practise Data Structures and Algorithms, and explore web development.
 
-🎯 Currently working towards becoming a Full Stack Developer.
-
-- 💡 Interested in software development and problem solving.
-- 🌱 Improving my programming and development skills.
-- 🚀 Building projects and learning through practice.
+- 💻 Working with C, C++ and JavaScript.
+- 🧠 Practising Data Structures and Algorithms.
+- 🌱 Exploring React and modern web technologies.
+- 🚀 Building projects and learning through hands-on experience.
+- 🎯 Working towards becoming a Software Engineer.
 
 ---
 
@@ -33,7 +32,7 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img src="https://img.shields.io/badge/React-Learning-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 </p>
 
 ---
@@ -52,12 +51,6 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
   <img src="https://streak-stats.demolab.com?user=Deep-o525&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak">
 </p>
 
-<h3 align="center">📈 Contribution Graph</h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Deep-o525&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Graph">
-</p>
-
 ---
 
 <h3 align="center">🐍 My Contribution Snake</h3>
@@ -67,15 +60,36 @@ I'm an IT student in Pune. I write C and C++, practise Data Structures and Algor
        alt="GitHub Contribution Snake">
 </p>
 
+---
 
-<h2>🚀 Featured Project</h2>
+<h2>🚀 Featured Projects</h2>
+
+<h3>🧠 AlgoVision</h3>
+
+An interactive DSA learning project focused on visualizing algorithms, understanding data structures and practising problem solving.
+
+<p>
+  <a href="https://github.com/Deep-o525/algovision">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+<h3>🚚 SS Road Carriers</h3>
+
+A logistics website project focused on presenting transportation services, fleet information and customer enquiries.
+
+<p>
+  <a href="https://github.com/Deep-o525/ss-road-carriers">
+    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
 
 <h3>🌐 Developer Portfolio</h3>
 
-A personal portfolio showcasing my development journey, skills and projects.
+My personal portfolio showcasing my development journey, skills and projects.
 
 <p>
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/">
+  <a href="https://deep-o525.github.io/deep-01-portfolio/">
     <img src="https://img.shields.io/badge/Explore_My_Portfolio-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=black">
   </a>
 </p>
