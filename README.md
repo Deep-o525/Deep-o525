@@ -89,7 +89,7 @@ A logistics website project focused on presenting transportation services, fleet
 My personal portfolio showcasing my development journey, skills and projects.
 
 <p>
-  <a href="https://deep-o525.github.io/deep-01-portfolio/">
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">
     <img src="https://img.shields.io/badge/Explore_My_Portfolio-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=black">
   </a>
 </p>
