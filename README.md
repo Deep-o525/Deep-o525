@@ -3,24 +3,23 @@
 <p align="center">
   <img src="./deep_chauhan_dc_triangle-2.gif" width="300" alt="Deep Chauhan DC Logo">
 </p>
-
-<h3 align="center">IT Student | Software Engineer in Progress</h3>
-
 <p align="center">
-  <img src="./file_00000000b14c8207b66398487857db68.png"
-       width="100%"
-       alt="Deep coding in VS Code">
+  <img src="./stark-banner.png" width="100%" alt="Deep Chauhan - Stark Edition">
 </p>
 
 <h2>👨‍💻 About Me</h2>
+<p>
+I'm an Information Technology student with an interest in software engineering and problem solving. I enjoy understanding how things work, strengthening my programming fundamentals, and turning ideas into practical projects.
+</p>
 
-I'm an IT student interested in software engineering, programming and problem solving. I work with C and C++, practise Data Structures and Algorithms, and explore web development.
+<ul>
+  <li>Working with C and C++.</li>
+  <li>Practising Data Structures and Algorithms.</li>
+  <li>Exploring web development with JavaScript and React.</li>
+  <li>Building projects to apply what I learn.</li>
+  <li>Continuously improving my software engineering skills.</li>
+</ul>
 
-- 💻 Working with C, C++ and JavaScript.
-- 🧠 Practising Data Structures and Algorithms.
-- 🌱 Exploring React and modern web technologies.
-- 🚀 Building projects and learning through hands-on experience.
-- 🎯 Working towards becoming a Software Engineer.
 
 ---
 
