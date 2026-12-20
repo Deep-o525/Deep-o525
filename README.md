@@ -4,7 +4,7 @@
   <img src="./deep_chauhan_dc_triangle-2.gif" width="300" alt="Deep Chauhan DC Logo">
 </p>
 
-<h3 align="center">IT Student | Aspiring Software Engineer</h3>
+<h3 align="center">IT Student | Software Engineer in Progress</h3>
 
 <p align="center">
   <img src="./file_00000000b14c8207b66398487857db68.png"
