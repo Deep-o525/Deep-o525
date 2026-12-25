@@ -1,113 +1,88 @@
-<h1 align="center">Hey, I'm Deep Chauhan 👋</h1>
+DEEP CHAUHAN
 
 <p align="center">
-  <img src="./deep_chauhan_dc_triangle-2.gif" width="300" alt="Deep Chauhan DC Logo">
-</p>
-<p align="center">
-  <img src="./stark-banner.png" width="100%" alt="Deep Chauhan - Stark Edition">
-</p>
+  <img src="deep_chauhan_dc_triangle-2.gif" width="170" alt="DC Logo"/>
+</p><h3 align="center">SOFTWARE ENGINEERING • PROBLEM SOLVING • BUILDING</h3><p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=IT+Student+%7C+Developer;C+%2B%2B+%7C+Data+Structures+%26+Algorithms;Learning+React+%7C+Building+Projects;Always+Building.+Always+Improving." alt="Typing SVG"/>
+</p>---
 
-<h2>👨‍💻 About Me</h2>
-<p>
-I'm an Information Technology student with an interest in software engineering and problem solving. I enjoy understanding how things work, strengthening my programming fundamentals, and turning ideas into practical projects.
-</p>
+"01 / ABOUT ME"
 
-<ul>
-  <li>Working with C and C++.</li>
-  <li>Practising Data Structures and Algorithms.</li>
-  <li>Exploring web development with JavaScript and React.</li>
-  <li>Building projects to apply what I learn.</li>
-  <li>Continuously improving my software engineering skills.</li>
-</ul>
+class Deep {
+public:
+    string role = "IT Student";
+    string focus = "Software Engineering";
+    string languages = "C, C++, JavaScript";
+    string interests = "DSA, Problem Solving, Development";
+    string currently_learning = "React";
 
+    void objective() {
+        cout << "Build. Learn. Improve.";
+    }
+};
 
----
+I'm an IT student interested in software engineering and problem-solving. I enjoy understanding how things work, practising data structures and algorithms, and building projects that turn ideas into practical experiences.
 
-<h2>💻 Tech Stack</h2>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-Learning-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-</p>
-
----
-
-<h2 align="center">📊 GitHub Stats & Activity</h2>
+"02 / TECHNOLOGY"
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Deep-o525&show_icons=true&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Stats">
-</p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode&theme=dark" alt="Technology stack"/>
+</p><p align="center">
+  <sub>React — Currently Learning</sub>
+</p>"03 / GITHUB INTELLIGENCE"
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deep-o525&layout=compact&theme=tokyonight&hide_border=true" width="95%" alt="Most Used Languages">
-</p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Deep-o525&show_icons=true&hide_border=true&bg_color=0B1424&title_color=38BDF8&text_color=C9D7E8&icon_color=8B5CF6&rank_icon=github" height="165" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deep-o525&layout=compact&hide_border=true&bg_color=0B1424&title_color=38BDF8&text_color=C9D7E8" height="165" alt="Top languages"/>
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=Deep-o525&hide_border=true&background=0B1424&ring=38BDF8&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=C9D7E8&dates=718096" width="90%" alt="GitHub streak"/>
+</p>"04 / SELECTED PROJECTS"
+
+<table>
+<tr>
+<td width="50%" valign="top">◈ AlgoVision
+
+Interactive learning experience for understanding data structures and algorithms through visualisation.
+
+Tech: React, JavaScript, CSS
+
+"Explore Repository →" (https://github.com/Deep-o525/algovision)
+
+</td>
+<td width="50%" valign="top">◈ SS Road Carriers
+
+A logistics website project focused on presenting transportation services and business information.
+
+Tech: React, Vite, CSS
+
+"Explore Repository →" (https://github.com/Deep-o525/ss-road-carriers)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">◈ Personal Portfolio
+
+My personal developer portfolio, built to showcase my work, projects and development journey.
+
+"Visit Portfolio →" (https://deep-o525.github.io/deep-01-portfolio-/)
+
+</td>
+</tr>
+</table>"05 / CONNECT"
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Deep-o525&theme=tokyonight&hide_border=true" width="95%" alt="GitHub Streak">
-</p>
-
----
-
-<h3 align="center">🐍 My Contribution Snake</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/output/github-contribution-grid-snake.svg"
-       alt="GitHub Contribution Snake">
-</p>
-
----
-
-<h2>🚀 Featured Projects</h2>
-
-<h3>🧠 AlgoVision</h3>
-
-An interactive DSA learning project focused on visualizing algorithms, understanding data structures and practising problem solving.
-
-<p>
-  <a href="https://github.com/Deep-o525/algovision">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-<h3>🚚 SS Road Carriers</h3>
-
-A logistics website project focused on presenting transportation services, fleet information and customer enquiries.
-
-<p>
-  <a href="https://github.com/Deep-o525/ss-road-carriers">
-    <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
-<h3>🌐 Developer Portfolio</h3>
-
-My personal portfolio showcasing my development journey, skills and projects.
-
-<p>
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=black">
-  </a>
-</p>
-
----
-
-<h2>🌐 Connect With Me</h2>
-
-<p>
-  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
   <a href="https://github.com/Deep-o525">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-0B1424?style=for-the-badge&logo=github&logoColor=38BDF8"/>
   </a>
-</p>
-
----
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1424?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+  </a>
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">
+    <img src="https://img.shields.io/badge/Portfolio-0B1424?style=for-the-badge&logo=googlechrome&logoColor=38BDF8"/>
+  </a>
+</p>---
 
 <p align="center">
-  <i>Learning, building and improving — one project at a time.</i>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1424,50:12345A,100:38BDF8&height=100&section=footer" width="100%" alt="Blue footer"/>
+  <sub>ENGINEER YOUR IDEAS. BUILD YOUR FUTURE.</sub>
 </p>
