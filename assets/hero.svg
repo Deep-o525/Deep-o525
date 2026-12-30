@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340"><rect width="1200" height="340" rx="25" fill="#111111"/>
-<defs><pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#FFFFFF" opacity=".075"/></pattern>
-<linearGradient id="orb" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#C7F36B"/><stop offset="1" stop-color="#2CCFB5"/></linearGradient></defs>
-<rect width="1200" height="340" rx="25" fill="url(#grid)"/>
-<circle cx="1000" cy="142" r="124" fill="none" stroke="#FFFFFF" opacity=".13" stroke-width="1.5"/>
-<circle cx="1000" cy="142" r="96" fill="none" stroke="#FFFFFF" opacity=".18" stroke-width="1.5"/>
-<circle cx="1000" cy="142" r="69" fill="url(#orb)"/>
-<rect x="840" y="212" width="86" height="86" rx="20" fill="#6039F5" transform="rotate(-12 883 255)"/>
-<circle cx="1133" cy="302" r="75" fill="#FF8247"/>
-<text x="54" y="46" fill="#C7F36B" font-size="13" font-family="monospace" letter-spacing="2">GITHUB.COM/DEEP-O525</text>
-<rect x="850" y="26" width="292" height="30" rx="15" fill="#C7F36B"/>
-<circle cx="870" cy="41" r="5" fill="#111111"/>
-<text x="885" y="46" fill="#111111" font-size="12" font-family="monospace" letter-spacing="1">OPEN TO BUILDING &amp; LEARNING</text>
-<text x="54" y="150" fill="#FFFFFF" font-size="88" font-weight="800" font-family="Arial,sans-serif">Deep</text>
-<text x="54" y="235" fill="#C7F36B" font-size="88" font-weight="800" font-family="Arial,sans-serif">Chauhan</text>
-<text x="58" y="274" fill="#FFFFFF" font-size="22" font-weight="700" font-family="Arial,sans-serif">Software Engineering / Problem Solving</text>
-<text x="58" y="305" fill="#B7B7B7" font-size="14" font-family="Arial,sans-serif">Learning fundamentals. Building practical things. Improving every iteration.</text>
-<text x="54" y="327" fill="#C7F36B" font-size="10" font-family="monospace" letter-spacing="2">DC / DIGITAL UNIVERSE — 01</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330"><rect width="1200" height="330" rx="12" fill="#17191D"/><defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#FFFFFF" stroke-opacity=".07"/></pattern></defs>
+<rect width="1200" height="330" rx="12" fill="url(#g)"/>
+<path d="M820 0V330M850 0V330" stroke="#FFFFFF" stroke-opacity=".10"/>
+<path d="M900 45H1150M900 54H1080M900 63H1120" stroke="#FFFFFF" stroke-opacity=".25"/>
+<text x="62" y="55" fill="#E34B4B" font-family="monospace" font-size="14" letter-spacing="3">DC / ENGINEERING NOTEBOOK</text>
+<text x="62" y="154" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="76" font-weight="700">Deep Chauhan</text>
+<text x="66" y="205" fill="#D7DBE1" font-family="monospace" font-size="23" letter-spacing="2">SOFTWARE ENGINEERING</text>
+<path d="M66 235H540" stroke="#E34B4B" stroke-width="4"/>
+<text x="66" y="274" fill="#AEB4BD" font-family="Arial,sans-serif" font-size="18">Understand the system. Build the thing. Improve the details.</text>
+<text x="66" y="308" fill="#7F8792" font-family="monospace" font-size="12" letter-spacing="2">PROGRAMMING / PROBLEM SOLVING / PRACTICAL BUILDS</text>
+<g transform="translate(930 120)" fill="none" stroke="#477BFF" stroke-width="2">
+<rect x="0" y="0" width="180" height="120" rx="5" stroke-opacity=".9"/>
+<path d="M22 24H76V54H130M76 54V92H150M130 54V24H158" stroke="#477BFF"/>
+<circle cx="22" cy="24" r="5" fill="#E34B4B" stroke="none"/><circle cx="130" cy="54" r="5" fill="#E34B4B" stroke="none"/><circle cx="150" cy="92" r="5" fill="#E34B4B" stroke="none"/>
+<path d="M90 -20V0M90 120V140M-20 60H0M180 60H200" stroke="#7F8792"/>
+</g></svg>
