@@ -1,105 +1,122 @@
-<!-- ═══════════════════════════════════════════════
-     DEEP CHAUHAN — DEVELOPER PROFILE
-     DESIGN: DIGITAL BRUTALISM / EDITORIAL
-════════════════════════════════════════════════ --><div align="center"><img src="deep_chauhan_dc_triangle-2.gif" width="145" alt="DC Logo"/><br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=8" width="100%"/><br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1200&color=477BFF&center=true&vCenter=true&width=600&lines=DEEP+CHAUHAN;SOFTWARE+ENGINEERING+%2F+PROBLEM+SOLVING;BUILDING+THINGS+THAT+MATTER." alt="Introduction"/>DEEP CHAUHAN
+<div align="center">
 
-SOFTWARE ENGINEERING / DEVELOPMENT
+<img src="deep_chauhan_dc_triangle-2.gif" width="125" alt="DC"/>
 
-Curiosity into code. Ideas into projects.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0D12&height=150&section=header&text=DEEP%20CHAUHAN&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=ENGINEERING%20MINDSET%20%2F%20SOFTWARE%20DEVELOPMENT&descSize=13&descAlignY=65&descColor=477BFF" width="100%"/>
 
-<br/><a href="https://deep-o525.github.io/deep-01-portfolio-/">
-  <img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-315EF5?style=for-the-badge&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">
-  <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=477BFF"/>
-</a><br/><br/>
+### `DC / ENGINEERING DIVISION`
 
-</div>---
+**BUILDING IDEAS INTO SOFTWARE.**
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=315EF5&height=2" width="100%"/>01 — THE DEVELOPER
+[PORTFOLIO](https://deep-o525.github.io/deep-01-portfolio/) · [LINKEDIN](https://www.linkedin.com/in/deep-chauhan-660a0732a/) · [GITHUB](https://github.com/Deep-o525)
 
-</div>I'm an Information Technology student focused on software engineering, programming fundamentals and problem-solving.
-
-I enjoy learning how systems work, strengthening my understanding of data structures and algorithms, and turning ideas into practical projects.
-
-CURRENT FOCUS
-
-- Strengthening C and C++ fundamentals
-- Practising Data Structures & Algorithms
-- Exploring JavaScript and React
-- Building practical software projects
+</div>
 
 ---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=315EF5&height=2" width="100%"/>02 — TECHNICAL TOOLKIT
+## `01` / SYSTEM PROFILE
 
-<br/><img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode&theme=dark" alt="Technologies"/><br/><sub>React — Currently Learning</sub>
+```text
+IDENTITY       DEEP CHAUHAN
+DOMAIN         SOFTWARE ENGINEERING
+EDUCATION      INFORMATION TECHNOLOGY
+BASE           INDIA
+MINDSET        BUILD / EXPERIMENT / IMPROVE
+STATUS         CURRENTLY BUILDING
+```
 
-</div>---
+I'm an Information Technology student interested in understanding how software works, solving problems and building practical digital experiences.
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=315EF5&height=2" width="100%"/>03 — SELECTED WORK
+I believe in learning the fundamentals, experimenting with ideas and improving through building.
 
-<sub>PROJECTS / EXPERIMENTS / BUILDING</sub>
+---
 
-</div><table width="100%">
-<tr>
-<td width="50%" valign="top"><img src="https://img.shields.io/badge/PROJECT_01-315EF5?style=flat-square"/>ALGOVISION
+## `02` / CURRENT OPERATIONS
 
-An interactive learning experience designed to make data structures and algorithms easier to understand through visualisation.
+| AREA | FOCUS |
+|:---|:---|
+| PROGRAMMING | C / C++ |
+| PROBLEM SOLVING | Data Structures & Algorithms |
+| WEB | HTML / CSS / JavaScript |
+| FRAMEWORK | React |
+| DEVELOPMENT | Git / GitHub |
+| EXPLORATION | Software Engineering |
 
-STACK
+---
 
-"React" "JavaScript" "CSS"
+## `03` / TECHNOLOGY MATRIX
 
-<a href="https://github.com/Deep-o525/algovision">VIEW PROJECT ↗</a>
+<div align="center">
 
-</td>
-<td width="50%" valign="top"><img src="https://img.shields.io/badge/PROJECT_02-315EF5?style=flat-square"/>SS ROAD CARRIERS
+<img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode&theme=dark" alt="Technology stack"/>
 
-A logistics website project focused on presenting transportation services and business information.
+</div>
 
-STACK
+---
 
-"React" "Vite" "CSS"
+## `04` / ENGINEERING PROJECTS
 
-<a href="https://github.com/Deep-o525/ss-road-carriers">VIEW PROJECT ↗</a>
+### [01] ALGOVISION
+**Interactive DSA Learning Platform**
 
-</td>
-</tr>
-<tr>
-<td colspan="2"><img src="https://img.shields.io/badge/PROJECT_03-315EF5?style=flat-square"/>PERSONAL PORTFOLIO
+An interactive learning experience that visualises algorithms and data structures to make complex concepts easier to understand.
 
-A personal digital space showcasing my developer journey, projects and work.
+`REACT` `JAVASCRIPT` `CSS`
 
-<a href="https://deep-o525.github.io/deep-01-portfolio-/">VISIT WEBSITE ↗</a>
+[ACCESS REPOSITORY →](https://github.com/Deep-o525/algovision)
 
-</td>
-</tr>
-</table>---
+---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=315EF5&height=2" width="100%"/>04 — GITHUB ACTIVITY
+### [02] SS ROAD CARRIERS
+**Logistics Web Experience**
 
-<br/><img src="https://github-readme-stats.vercel.app/api?username=Deep-o525&show_icons=true&hide_border=true&bg_color=0D0D10&title_color=477BFF&text_color=E5E7EB&icon_color=477BFF" width="90%" alt="GitHub statistics"/><br/><br/>
+A website project focused on presenting transportation services and creating a digital experience for a logistics business.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deep-o525&layout=compact&hide_border=true&bg_color=0D0D10&title_color=477BFF&text_color=E5E7EB" width="65%" alt="Most used languages"/><br/><br/>
+`REACT` `VITE` `CSS`
 
-<img src="https://streak-stats.demolab.com?user=Deep-o525&hide_border=true&background=0D0D10&ring=477BFF&fire=477BFF&currStreakLabel=477BFF&sideLabels=E5E7EB&dates=9CA3AF" width="90%" alt="GitHub streak"/></div>---
+[ACCESS REPOSITORY →](https://github.com/Deep-o525/ss-road-carriers)
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=315EF5&height=2" width="100%"/>05 — FIND ME HERE
+---
 
-<br/><a href="https://github.com/Deep-o525">
-<img src="https://img.shields.io/badge/GITHUB-0D0D10?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+### [03] DEEP / DIGITAL EXPERIENCE
+**Personal Developer Portfolio**
+
+A personal digital space built to showcase my work, experiments, technical interests and development journey.
+
+[VISIT LIVE PROJECT →](https://deep-o525.github.io/deep-01-portfolio/)
+
+---
+
+## `05` / DEVELOPMENT LOG
+
+```text
+[ ACTIVE ]  Strengthening C and C++ fundamentals
+[ ACTIVE ]  Practising Data Structures & Algorithms
+[ ACTIVE ]  Exploring React and JavaScript
+[ ACTIVE ]  Building practical projects
+```
+
+---
+
+## `06` / CONNECT
+
+<div align="center">
+
+<a href="https://github.com/Deep-o525">
+<img src="https://img.shields.io/badge/GITHUB-0B0D12?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">
-<img src="https://img.shields.io/badge/LINKEDIN-0D0D10?style=for-the-badge&logo=linkedin&logoColor=477BFF"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0B0D12?style=for-the-badge&logo=linkedin&logoColor=477BFF"/>
 </a>
-<a href="https://deep-o525.github.io/deep-01-portfolio-/">
-<img src="https://img.shields.io/badge/PORTFOLIO-0D0D10?style=for-the-badge&logo=googlechrome&logoColor=477BFF"/>
-</a><br/><br/>
+<a href="https://deep-o525.github.io/deep-01-portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-0B0D12?style=for-the-badge&logo=googlechrome&logoColor=477BFF"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0D,100:315EF5&height=110&section=footer&text=BUILD.%20LEARN.%20EVOLVE.&fontColor=FFFFFF&fontSize=19&fontAlignY=65" width="100%"/><sub>DESIGNED WITH INTENTION · DEEP CHAUHAN</sub>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D12,100:315EF5&height=120&section=footer&text=BUILD.%20LEARN.%20EVOLVE.&fontColor=FFFFFF&fontSize=20&fontAlignY=65" width="100%"/>
+
+**DC // END OF TRANSMISSION**
 
 </div>
