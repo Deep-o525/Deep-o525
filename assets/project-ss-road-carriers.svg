@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="245" viewBox="0 0 560 245"><rect width="560" height="245" rx="25" fill="#F3F1E9"/>
+<rect x="16" y="16" width="528" height="106" rx="17" fill="#FF8247"/>
+<circle cx="493" cy="42" r="17" fill="#111111"/>
+<path d="M485 42h16m-7 -7 7 7-7 7" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+<text x="35" y="47" font-family="monospace" font-size="12" fill="#111111">02 / FEATURED BUILD</text>
+<text x="35" y="96" font-family="Arial" font-size="48" font-weight="800" fill="#111111">SS Road Carriers</text>
+<text x="28" y="160" font-family="Arial" font-size="20" font-weight="700" fill="#111111">Logistics web project</text>
+<text x="28" y="194" font-family="Arial" font-size="15" fill="#6D6B64">A digital experience for a transport business.</text>
+<text x="28" y="222" font-family="monospace" font-size="11" fill="#6D6B64">OPEN REPOSITORY ↗</text>
+</svg>
