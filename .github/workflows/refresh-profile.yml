@@ -1,10 +1,15 @@
-
-name: Refresh GitHub Profile
+name: Refresh DC Digital Universe
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 */6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "profile/generate.py"
+      - ".github/workflows/refresh-profile.yml"
 
 permissions:
   contents: write
@@ -12,7 +17,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -22,7 +27,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate profile assets
+      - name: Generate dashboard assets from GitHub API
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python profile/generate.py
@@ -32,5 +37,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/ profile_stats.json
-          git diff --cached --quiet || git commit -m "Update GitHub profile assets"
+          git diff --cached --quiet || git commit -m "Refresh DC dashboard metrics"
           git push
