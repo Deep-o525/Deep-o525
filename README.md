@@ -31,6 +31,10 @@ I prefer building something, testing what breaks, and improving it over claiming
 
 <img src="./assets/stats.svg" width="100%" alt="Public GitHub account snapshot"/>
 
+<br/>
+
+<img src="./assets/languages.svg" width="100%" alt="Public repository language breakdown"/>
+
 </div>
 
 <sub>Account metrics are read from GitHub's public API. Language percentages represent code volume in public, non-fork, non-archived repositories — they are not a measure of proficiency.</sub>
