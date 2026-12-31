@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="188" viewBox="0 0 1120 188" role="img" aria-labelledby="t d">
+<title id="t">Current workbench</title><desc id="d">Four current learning tracks.</desc>
+<rect width="1120" height="188" rx="14" fill="#111722"/><path d="M18 18H1102V170H18Z" fill="none" stroke="#35445B"/>
+<text x="36" y="46" fill="#8EA1BC" font-family="monospace" font-size="12" letter-spacing="3">CURRENT WORKBENCH / IN PROGRESS</text>
+<g font-family="Arial">
+ <path d="M36 68H1084" stroke="#35445B"/>
+ <text x="38" y="103" fill="#E36B72" font-family="monospace" font-size="13">01</text><text x="82" y="103" fill="#F2F5FA" font-size="18" font-weight="700">C / C++</text><text x="82" y="129" fill="#9EACC0" font-size="13">Programming fundamentals</text>
+ <path d="M310 80V145" stroke="#35445B"/>
+ <text x="342" y="103" fill="#7DAAFF" font-family="monospace" font-size="13">02</text><text x="386" y="103" fill="#F2F5FA" font-size="18" font-weight="700">DSA</text><text x="386" y="129" fill="#9EACC0" font-size="13">Problem solving</text>
+ <path d="M590 80V145" stroke="#35445B"/>
+ <text x="622" y="103" fill="#72D6B0" font-family="monospace" font-size="13">03</text><text x="666" y="103" fill="#F2F5FA" font-size="18" font-weight="700">JAVASCRIPT</text><text x="666" y="129" fill="#9EACC0" font-size="13">Language and web fundamentals</text>
+ <path d="M870 80V145" stroke="#35445B"/>
+ <text x="902" y="103" fill="#E9B96C" font-family="monospace" font-size="13">04</text><text x="946" y="103" fill="#F2F5FA" font-size="18" font-weight="700">REACT</text><text x="946" y="129" fill="#9EACC0" font-size="13">Practical interfaces</text>
+</g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-labelledby="t d">
+<title id="t">DEEP personal portfolio project panel</title><desc id="d">A WebGL-inspired scene with a wireframe form.</desc>
+<rect width="560" height="210" rx="14" fill="#111722"/><path d="M18 18H542V192H18Z" fill="none" stroke="#35445B"/>
+<text x="34" y="45" fill="#E36B72" font-family="monospace" font-size="12" letter-spacing="3">BUILD / 02 — PERSONAL PORTFOLIO</text>
+<text x="34" y="91" fill="#F2F5FA" font-family="Arial" font-size="34" font-weight="700">DEEP / Portfolio</text>
+<text x="34" y="121" fill="#A9B5C7" font-family="Arial" font-size="15">Experiments built from the ground up.</text>
+<g transform="translate(385 38)" fill="none" stroke="#6FA4FF">
+ <path d="M0 105L62 0L124 105Z" stroke-width="2"/><path d="M0 105L62 70L124 105M62 0V70M31 52L93 52M15 79L109 79" stroke-opacity=".7"/>
+ <path d="M62 0L31 52L62 70L93 52Z" stroke="#E36B72" stroke-width="2"/>
+ <circle cx="62" cy="70" r="4" fill="#E36B72" stroke="none"/>
+</g>
+<text x="34" y="174" fill="#72D6B0" font-family="monospace" font-size="12" letter-spacing="2">WEBGL2 / BFS LAB / SORTING VISUALIZER</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Deep Chauhan — DC engineering identity</title><desc id="desc">A custom DC monogram, technical grid, and software engineering introduction.</desc>
+<defs>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#AAB7C8" stroke-opacity=".075"/></pattern>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171C26"/><stop offset="1" stop-color="#0B0E14"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#70A7FF"/><stop offset="1" stop-color="#2F66D8"/></linearGradient>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#panel)"/><rect width="1200" height="390" rx="18" fill="url(#grid)"/>
+<path d="M28 28H1172V362H28Z" fill="none" stroke="#65758C" stroke-opacity=".22"/>
+<path d="M34 82H1166" stroke="#E14D58" stroke-width="3"/>
+<text x="58" y="57" fill="#E76A70" font-family="monospace" font-size="15" letter-spacing="4">PERSONAL SYSTEM / DC-04</text>
+<g transform="translate(66 111)">
+ <path d="M120 0L232 194H8Z" fill="none" stroke="url(#blue)" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M72 151V69L119 145L167 69V151" fill="none" stroke="#F3F5F8" stroke-width="13" stroke-linecap="square" stroke-linejoin="miter"/>
+ <path d="M120 14V-10M120 194V215M8 194H-12M232 194H252" stroke="#E14D58" stroke-width="2"/>
+ <circle cx="120" cy="0" r="5" fill="#E14D58"/><circle cx="8" cy="194" r="5" fill="#E14D58"/><circle cx="232" cy="194" r="5" fill="#E14D58"/>
+ <text x="120" y="246" fill="#7F91AA" font-family="monospace" font-size="11" text-anchor="middle" letter-spacing="3">MARK / 001</text>
+</g>
+<g transform="translate(360 130)">
+ <text x="0" y="0" fill="#A7B5C9" font-family="monospace" font-size="14" letter-spacing="3">HELLO, I'M</text>
+ <text x="-3" y="78" fill="#F4F6FA" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2">Deep Chauhan</text>
+ <text x="2" y="124" fill="#7EABFF" font-family="monospace" font-size="22" letter-spacing="3">SOFTWARE ENGINEERING</text>
+ <path d="M2 151H620" stroke="#E14D58" stroke-width="3"/>
+ <text x="2" y="190" fill="#D3DAE5" font-family="Arial,sans-serif" font-size="19">Learn the fundamentals. Build with intent.</text>
+ <text x="2" y="220" fill="#D3DAE5" font-family="Arial,sans-serif" font-size="19">Test what breaks. Improve the details.</text>
+</g>
+<g transform="translate(1010 122)" fill="none" stroke="#6E89B5" stroke-opacity=".55">
+ <rect width="132" height="132" rx="8"/><path d="M18 26H114M18 42H88M18 58H104M18 74H70M18 90H112"/>
+ <circle cx="114" cy="26" r="4" fill="#E14D58" stroke="none"/><circle cx="88" cy="42" r="4" fill="#6FA4FF" stroke="none"/>
+</g>
+<text x="360" y="330" fill="#77869B" font-family="monospace" font-size="13" letter-spacing="2">PROGRAMMING / DSA / PRACTICAL BUILDS</text>
+<text x="1140" y="330" fill="#77869B" font-family="monospace" font-size="12" text-anchor="end">V4.0</text>
+</svg>
