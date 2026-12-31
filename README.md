@@ -1,91 +1,85 @@
 <div align="center">
-  <img src="./assets/deep-fieldnote.svg" width="100%" alt="Deep Chauhan — Learn deeply. Build deliberately." />
+  <img src="./assets/deep-signal.svg" width="100%" alt="DEEP. I build to understand." />
   <p>
-    <a href="https://deep-o525.github.io/deep-01-portfolio-/">Portfolio ↗</a>
-    &nbsp; / &nbsp;
-    <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LinkedIn ↗</a>
-    &nbsp; / &nbsp;
-    <a href="mailto:deepchauhan0426@gmail.com">Email ↗</a>
+    <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO ↗</a>
+    &nbsp; &nbsp; <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN ↗</a>
+    &nbsp; &nbsp; <a href="mailto:deepchauhan0426@gmail.com">SAY HELLO ↗</a>
   </p>
 </div>
 
 ---
 
-### A little about me
+## The person behind the commits
 
-I'm Deep — an IT student in Pune, India, working towards software engineering.
+I'm Deep Chauhan, an Information Technology student in Pune, India, working towards software engineering.
 
-I like the part of building software that happens beneath the surface: understanding why something works, finding where it breaks, and making the solution clearer. I'm currently strengthening my programming fundamentals, data structures and algorithms, and the way I build for the web.
+I’m interested in how software works, not just how it looks. I enjoy breaking a problem into smaller parts, understanding the logic, and turning that understanding into something people can use.
 
-I value **clarity over cleverness** and projects I can explain from the first line to the last.
+**My rule:** if I build it, I should be able to explain it.
 
-### Things I've been building
+## Selected work / 2026
 
-**01 / AlgoVision**
+### 01 — AlgoVision
+**Making algorithms easier to see, understand and explore.**
 
-An interactive learning project for exploring data structures and algorithms through visual, step-by-step demonstrations.
+An interactive learning app with step-by-step visual demonstrations of sorting, searching, data structures and pathfinding. Includes short explanations and English / Hinglish learning content.
 
-- Sorting and searching, plus graph traversal and pathfinding
-- Arrays, stacks, queues and linked lists
-- Complexity notes, code examples and English / Hinglish explanations
-- Built with React, JavaScript, Vite and CSS
+`React` `JavaScript` `Vite`
 
-[View source](https://github.com/Deep-o525/algovision) · [Try the app](https://algovision-dusky.vercel.app)
+[EXPLORE SOURCE ↗](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [OPEN LIVE APP ↗](https://algovision-dusky.vercel.app)
 
 ---
 
-**02 / DEEP — Portfolio**
+### 02 — DEEP / Portfolio
+**A personal web experience with experiments under the surface.**
 
-A personal web experience built around a custom visual identity, with interactive browser experiments.
+A custom-designed portfolio featuring WebGL2 experiments, a sorting visualizer and a breadth-first search lab.
 
-- WebGL2 experiments
-- Sorting visualizer and breadth-first search lab
-- Responsive interface and custom visual design
-- Built with HTML, CSS, JavaScript and WebGL2
+`HTML` `CSS` `JavaScript` `WebGL2`
 
-[View source](https://github.com/Deep-o525/deep-01-portfolio-) · [Visit the portfolio](https://deep-o525.github.io/deep-01-portfolio-/)
+[EXPLORE SOURCE ↗](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [VISIT WEBSITE ↗](https://deep-o525.github.io/deep-01-portfolio-/)
 
 ---
 
-**03 / SS Road Carriers**
+### 03 — SS Road Carriers
+**A practical digital presence for a transport business.**
 
-A logistics website project in planning and development. The focus is a practical, customer-friendly way to present transport services and make enquiries easier.
+A logistics website project in planning and development, with a focus on clear service information and simpler customer enquiries.
 
-[View repository](https://github.com/Deep-o525/ss-road-carriers)
+[VIEW PROJECT REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
 
 ---
 
-**04 / Daily Code**
+### 04 — Daily Code
+**Small problems. Consistent practice.**
 
-A growing collection of programming practice and problem-solving exercises.
+A growing collection of programming exercises and problem-solving practice.
 
-[View repository](https://github.com/Deep-o525/Daily-code)
+[VIEW PRACTICE LOG ↗](https://github.com/Deep-o525/Daily-code)
 
-### Current learning
+## On my workbench
 
-| Focus | What I'm working on |
-|---|---|
-| C / C++ | Fundamentals and writing better solutions |
-| DSA | Problem solving, complexity and implementation |
-| JavaScript | Core language concepts and browser behaviour |
-| React | Components and maintainable interfaces |
-| Open source | Reading existing code and making focused contributions |
+| Learning | Current focus |
+|:--|:--|
+| C / C++ | Fundamentals, implementation |
+| Data structures & algorithms | Problem solving, complexity |
+| JavaScript | Language fundamentals, browser APIs |
+| React | Components, interface architecture |
+| Open source | Reading code, tracing issues, focused fixes |
 
-### How I approach engineering
+## Principles I try to follow
 
-- Understand the problem before reaching for a solution.
-- Keep implementations small enough to reason about.
-- Test normal cases and edge cases.
-- Be honest about what is complete, what is experimental, and what still needs work.
+- Understand first. Implement second.
+- Prefer readable code over clever shortcuts.
+- Test edge cases, not just the happy path.
+- Be transparent about what works and what is still in progress.
 
-### Beyond my own repositories
+## Outside my own code
 
-I'm learning how established projects are structured and how to contribute responsibly: reproduce an issue, trace the cause, test a focused fix, and communicate it clearly.
-
-Currently exploring [RAGFlow](https://github.com/infiniflow/ragflow).
+Currently learning how established open-source projects are structured and exploring [RAGFlow](https://github.com/infiniflow/ragflow).
 
 ---
 
 <div align="center">
-  <sub>Still learning. Still shipping. Still asking why.</sub>
+  <sub>NOT FINISHED. NOT STANDING STILL.</sub>
 </div>
