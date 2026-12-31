@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b25"/><stop offset="1" stop-color="#080d13"/></linearGradient><linearGradient id="line" x2="1"><stop stop-color="#287fb4"/><stop offset="1" stop-color="#76ddff"/></linearGradient></defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/><path d="M0 210H1200" stroke="#263b49"/><text x="38" y="42" fill="#7e9aaa" font-family="Arial" font-size="13" letter-spacing="3">DC / CURRENT ENGINEERING FOCUS</text>
+<g font-family="Arial"><text x="40" y="105" fill="#eaf6fb" font-size="28" font-weight="700">01  FOUNDATIONS</text><text x="40" y="137" fill="#91a7b4" font-size="16">C / C++ · DSA · problem solving</text><path d="M40 160H350" stroke="url(#line)" stroke-width="3"/>
+<text x="440" y="105" fill="#eaf6fb" font-size="28" font-weight="700">02  WEB ENGINEERING</text><text x="440" y="137" fill="#91a7b4" font-size="16">JavaScript · React · practical builds</text><path d="M440 160H750" stroke="url(#line)" stroke-width="3"/>
+<text x="840" y="105" fill="#eaf6fb" font-size="28" font-weight="700">03  OPEN SOURCE</text><text x="840" y="137" fill="#91a7b4" font-size="16">Read · reproduce · fix · contribute</text><path d="M840 160H1150" stroke="url(#line)" stroke-width="3"/>
+<text x="40" y="235" fill="#5f7888" font-size="11" letter-spacing="2">LEARNING IN PUBLIC — NO INFLATED CLAIMS, JUST REAL PROGRESS</text></g></svg>
