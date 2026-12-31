@@ -1,104 +1,113 @@
 <div align="center">
-  <img src="./assets/stark-hero.svg" width="100%" alt="Deep Chauhan — personal engineering identity" />
+  <img src="./assets/dc-hero-v2.svg" width="100%" alt="Deep Chauhan — DC personal engineering identity" />
 </div>
 
 <div align="center">
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/portfolio-mark.svg" width="20" height="20" alt="Portfolio" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="./assets/linkedin-mark.svg" width="20" height="20" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Deep-o525"><img src="https://cdn.simpleicons.org/github/E6EDF3" width="20" height="20" alt="GitHub" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:deepchauhan0426@gmail.com"><img src="https://cdn.simpleicons.org/gmail/E6EDF3" width="20" height="20" alt="Email" /></a>
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:deepchauhan0426@gmail.com">EMAIL</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Deep-o525">GITHUB</a>
 </div>
 
 ---
 
-## 01 / THE ENGINEER
+## 00 / ABOUT
 
-I'm **Deep Chauhan**, an Information Technology student working towards software engineering.
+I'm **Deep Chauhan**, an Information Technology student in Pune, working towards becoming a software engineer.
 
-I enjoy understanding how things work beneath the surface — from data structures and algorithms to the systems that bring an application together. I learn by building, testing, debugging and improving. This profile is a record of that process: the projects, the experiments and the lessons behind them.
+I like getting to the reason behind things: how an algorithm behaves, why an interface feels right, and what makes a project reliable. I learn by writing code, testing ideas, debugging mistakes and improving the result.
 
-## 02 / SELECTED BUILDS
+This profile is my engineering log — real projects, experiments, learning notes and contributions as they happen.
+
+## 01 / SELECTED WORK
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/stark-algovision.svg" width="100%" alt="AlgoVision visual" />
+<img src="./assets/v4-algovision.svg" width="100%" alt="AlgoVision — interactive algorithm learning lab" />
 
 **01 — AlgoVision**
 
 An interactive learning lab for sorting, searching, pathfinding and data structures, with step-by-step explanations and English/Hinglish learning content.
 
-`React` · `JavaScript` · `Vite`
+**Stack:** React · JavaScript · Vite
 
-[ SOURCE CODE ↗](https://github.com/Deep-o525/algovision) · [ LIVE PROJECT ↗](https://algovision-dusky.vercel.app)
+[REPOSITORY ↗](https://github.com/Deep-o525/algovision) · [LIVE DEMO ↗](https://algovision-dusky.vercel.app)
 </td>
 <td width="50%" valign="top">
-<img src="./assets/stark-portfolio.svg" width="100%" alt="DEEP portfolio visual" />
+<img src="./assets/v4-portfolio.svg" width="100%" alt="DEEP — personal portfolio and interactive experiments" />
 
-**02 — DEEP Portfolio**
+**02 — DEEP / Portfolio**
 
 A personal digital workshop featuring WebGL2 experiments, a sorting visualizer and a BFS lab. Built as a hands-on exploration of interactive web experiences.
 
-`HTML` · `CSS` · `JavaScript` · `WebGL2`
+**Stack:** HTML · CSS · JavaScript · WebGL2
 
-[ SOURCE CODE ↗](https://github.com/Deep-o525/deep-01-portfolio-) · [ OPEN PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
+[REPOSITORY ↗](https://github.com/Deep-o525/deep-01-portfolio-) · [LIVE PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/project-ss-road-carriers.svg" width="100%" alt="SS Road Carriers project visual" />
+<img src="./assets/project-ss-road-carriers.svg" width="100%" alt="SS Road Carriers — logistics business website project" />
 
 **03 — SS Road Carriers**
 
-A business-focused logistics website concept in progress, centred on presenting transport services clearly and making customer enquiries straightforward.
+A logistics-focused business website project in progress, designed around clear service information and straightforward customer enquiries.
 
-`React` · `Vite` · `CSS`
+**Stack:** React · Vite · CSS
 
-[ PROJECT REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
+[REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
 </td>
 <td width="50%" valign="top">
-<img src="./assets/project-carriers.svg" width="100%" alt="Building in public visual" />
+<img src="./assets/dc-open-source.svg" width="100%" alt="Open source contribution workflow" />
 
-**BUILDING IN PUBLIC**
+**04 — Open-source journey**
 
-I share practical experiments, improvements and lessons as projects evolve. I value code I can explain, decisions I can defend and progress that can be verified.
+Learning to work inside existing codebases: understand the issue, reproduce it, trace the cause, make a focused fix and explain the change.
+
+Exploring projects including **RAGFlow**. I'll list contributions here when there are real pull requests to point to.
 </td>
 </tr>
 </table>
 
-## 03 / THE WORKBENCH
+## 02 / CURRENT WORKBENCH
 
-<img src="./assets/dc-focus.svg" width="100%" alt="Current engineering focus: programming foundations, web engineering and open source" />
+<img src="./assets/v4-workbench.svg" width="100%" alt="Current learning tracks: C and C++, DSA, JavaScript and React" />
 
-- **Programming:** C and C++ fundamentals
-- **Problem solving:** Data Structures & Algorithms
-- **Web engineering:** JavaScript and React
-- **Workflow:** Git, GitHub, debugging and iterative development
+| Track | Focus |
+|:--|:--|
+| Programming | C and C++ fundamentals |
+| Problem solving | Data Structures & Algorithms |
+| Web engineering | JavaScript, HTML, CSS and React |
+| Developer workflow | Git, GitHub, debugging and documentation |
 
-## 04 / OPEN SOURCE
+## 03 / GITHUB SNAPSHOT
 
-<img src="./assets/dc-open-source.svg" width="100%" alt="Open source contribution workflow" />
+<img src="./assets/dc-account-snapshot.svg" width="100%" alt="Public GitHub account snapshot: 5 repositories, 10 stars, 4 followers and 19 following" />
 
-I'm learning how to contribute responsibly to real-world codebases. My approach is to understand the issue, reproduce the behaviour, trace the relevant code, make a focused change and explain the reasoning clearly.
+<sub>Public account figures recorded in the profile repository. They will change as the account grows — no generated contribution claims or inflated numbers.</sub>
 
-I'm exploring projects including **RAGFlow**. Contribution highlights will be added here when there are real issues and pull requests to link to.
-
-## 05 / TOOLS I USE
+## 04 / TOOLKIT
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode&theme=dark" alt="C, C++, HTML, CSS, JavaScript, React, Git, GitHub and VS Code" />
 </div>
 
+## 05 / HOW I BUILD
+
+- **Understand first:** read the problem and inspect the existing code.
+- **Build in small steps:** prefer clear, testable changes over shortcuts.
+- **Verify the result:** run it, test edge cases and fix what breaks.
+- **Share honestly:** document what works, what doesn't and what I learned.
+
 ---
 
 <div align="center">
   <h3>UNDERSTAND → BUILD → TEST → REFINE</h3>
-  <sub>ENGINEERING ISN'T A LOOK. IT'S THE WORK BEHIND THE RESULT.</sub>
+  <sub>DC / PERSONAL ENGINEERING LOG</sub>
   <br/><br/>
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO</a> ·
-  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN</a> ·
-  <a href="mailto:deepchauhan0426@gmail.com">SAY HELLO</a>
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">EXPLORE MY WORK ↗</a>
 </div>
