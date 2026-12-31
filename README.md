@@ -41,7 +41,11 @@ An interactive learning app that makes data structures and algorithms easier to 
 
 **Built with:** React · JavaScript · Vite
 
-[⌘ VIEW SOURCE](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [↗ LIVE APP](https://algovision-dusky.vercel.app)
+<p>
+  <a href="https://github.com/Deep-o525/algovision"><img src="./assets/icon-github.svg" width="20" height="20" align="absmiddle" alt="GitHub" /> &nbsp; SOURCE CODE</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://algovision-dusky.vercel.app"><img src="./assets/icon-live.svg" width="20" height="20" align="absmiddle" alt="Live" /> &nbsp; LIVE EXPERIENCE</a>
+</p>
 
 ---
 
@@ -59,7 +63,11 @@ My personal web experience, built around a custom visual identity and interactiv
 
 **Built with:** HTML · CSS · JavaScript · WebGL2
 
-[⌘ VIEW SOURCE](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [◎ VISIT PORTFOLIO](https://deep-o525.github.io/deep-01-portfolio-/)
+<p>
+  <a href="https://github.com/Deep-o525/deep-01-portfolio-"><img src="./assets/icon-github.svg" width="20" height="20" align="absmiddle" alt="GitHub" /> &nbsp; SOURCE CODE</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/icon-live.svg" width="20" height="20" align="absmiddle" alt="Live" /> &nbsp; LIVE PORTFOLIO</a>
+</p>
 
 ---
 
@@ -71,7 +79,9 @@ My personal web experience, built around a custom visual identity and interactiv
 
 A logistics website project in planning and development. The goal is to present transport services clearly and make customer enquiries easier.
 
-[⌘ VIEW REPOSITORY](https://github.com/Deep-o525/ss-road-carriers)
+<p>
+  <a href="https://github.com/Deep-o525/ss-road-carriers"><img src="./assets/icon-github.svg" width="20" height="20" align="absmiddle" alt="GitHub" /> &nbsp; PROJECT REPOSITORY</a>
+</p>
 
 ---
 
@@ -83,7 +93,9 @@ A logistics website project in planning and development. The goal is to present 
 
 A growing collection of programming exercises and problem-solving practice — a record of learning through repetition.
 
-[⌘ VIEW REPOSITORY](https://github.com/Deep-o525/Daily-code)
+<p>
+  <a href="https://github.com/Deep-o525/Daily-code"><img src="./assets/icon-github.svg" width="20" height="20" align="absmiddle" alt="GitHub" /> &nbsp; PRACTICE REPOSITORY</a>
+</p>
 
 ## 03 / TOOLS ON MY WORKBENCH
 
