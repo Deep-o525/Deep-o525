@@ -5,7 +5,7 @@
 <div align="center">
   <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/portfolio-mark.svg" width="20" height="20" alt="Portfolio" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="20" height="20" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="./assets/linkedin-mark.svg" width="20" height="20" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/Deep-o525"><img src="https://cdn.simpleicons.org/github/E6EDF3" width="20" height="20" alt="GitHub" /></a>
 </div>
