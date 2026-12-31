@@ -47,7 +47,7 @@ A personal digital workshop featuring WebGL2 experiments, a sorting visualizer a
 </tr>
 </table>
 
-## CURRENT WORKBENCH
+## THE WORKBENCH
 
 <img src="./assets/stark-workbench.svg" width="100%" alt="Current learning areas" />
 
@@ -55,6 +55,21 @@ A personal digital workshop featuring WebGL2 experiments, a sorting visualizer a
 - **Problem solving:** Data Structures & Algorithms
 - **Web engineering:** JavaScript and React
 - **Practice:** Building, debugging and improving real projects
+
+## GITHUB / ACTIVITY
+
+<div align="center">
+  <img src="./assets/stats.svg" width="100%" alt="Live public GitHub account statistics" />
+  <img src="./assets/languages.svg" width="100%" alt="Programming language breakdown across public repositories" />
+  <br/>
+  <img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution activity snake animation" />
+</div>
+
+## TECH STACK
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,git,github,vscode&theme=dark" alt="C, C++, HTML, CSS, JavaScript, React, Git, GitHub and VS Code" />
+</div>
 
 ---
 
