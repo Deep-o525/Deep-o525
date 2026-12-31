@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180">
+<rect width="1200" height="180" rx="16" fill="#0b1219"/><path d="M0 145H1200" stroke="#263744"/>
+<g font-family="Arial,sans-serif"><text x="36" y="45" fill="#8ca2b0" font-size="12" letter-spacing="3">CURRENT WORKBENCH / 03</text>
+<g fill="#e8f1f5" font-size="20" font-weight="700"><text x="36" y="100">C / C++</text><text x="330" y="100">DSA</text><text x="625" y="100">JavaScript</text><text x="920" y="100">React</text></g>
+<g fill="#71cfff" font-size="12" letter-spacing="2"><text x="36" y="126">FOUNDATIONS</text><text x="330" y="126">PROBLEM SOLVING</text><text x="625" y="126">WEB ENGINEERING</text><text x="920" y="126">BUILDING UI</text></g>
+<g stroke="#315267" stroke-width="2"><path d="M280 62V135M575 62V135M870 62V135"/></g>
+<circle cx="36" cy="158" r="3" fill="#65d2ff"/><text x="49" y="162" fill="#728895" font-size="10" letter-spacing="2">PROGRESS IS BUILT ONE CONCEPT AT A TIME</text></g></svg>
