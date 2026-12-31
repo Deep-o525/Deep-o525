@@ -85,22 +85,30 @@ A growing collection of programming exercises and problem-solving practice — a
 
 [VIEW REPOSITORY ↗](https://github.com/Deep-o525/Daily-code)
 
-## What I'm working on
+## Current toolkit & learning
 
-<kbd>C</kbd> <kbd>C++</kbd> <kbd>DSA</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Git</kbd> <kbd>Open Source</kbd>
+<p>
+  <img src="https://img.shields.io/badge/C-171714?style=for-the-badge&logo=c&logoColor=ff8a5e" alt="C" />
+  <img src="https://img.shields.io/badge/C++-171714?style=for-the-badge&logo=cplusplus&logoColor=ff8a5e" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-171714?style=for-the-badge&logo=javascript&logoColor=ff8a5e" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-171714?style=for-the-badge&logo=react&logoColor=ff8a5e" alt="React" />
+  <img src="https://img.shields.io/badge/Git-171714?style=for-the-badge&logo=git&logoColor=ff8a5e" alt="Git" />
+</p>
+
+*Learning in progress — not a claim of mastery.*
 
 - Improving problem-solving and implementation skills.
 - Learning to write readable, testable code.
 - Exploring how established open-source projects are structured.
 - Building practical interfaces and learning from each iteration.
 
-## A few principles
+## How I approach a build
 
-| 01 | Understand the problem before writing the solution. |
-|:--:|:--|
-| 02 | Make code readable enough to explain. |
-| 03 | Test edge cases, not only the happy path. |
-| 04 | Be clear about what is finished and what is still in progress. |
+<img src="./assets/build-loop.svg" width="100%" alt="Understand, break it down, build and test, improve." />
+
+I try to keep the process simple: understand the problem, split it into manageable pieces, test the result, and improve what doesn't hold up.
+
+**The goal isn't just to make it work. It's to know why it works.**
 
 ## Currently exploring
 
