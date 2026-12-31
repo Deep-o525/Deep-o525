@@ -16,7 +16,7 @@
 
 **IT student. Curious builder. Future software engineer.**
 
-I'm based in Pune, India. I enjoy understanding how things work, turning ideas into usable software, and improving a solution until the logic makes sense — not just the screen.
+I'm based in Vapi, Gujarat, India. I enjoy understanding how things work, turning ideas into usable software, and improving a solution until the logic makes sense — not just the screen.
 
 I’m currently strengthening my programming fundamentals, data structures and algorithms, and front-end engineering. I prefer building things I can explain over collecting tools I barely understand.
 
