@@ -106,7 +106,9 @@ A growing collection of programming exercises and problem-solving practice — a
 
 ## 04 / HOW I APPROACH A BUILD
 
-<p align="center"><img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/main/assets/build-loop.svg" width="100%" alt="Understand, break it down, build and test, improve." /></p>
+| **01 — UNDERSTAND** | **02 — BREAK IT DOWN** | **03 — BUILD & TEST** | **04 — IMPROVE** |
+|:---:|:---:|:---:|:---:|
+| Find the real problem. | Split it into clear pieces. | Make it work; check the logic. | Refine what doesn't hold up. |
 
 I try to keep the process simple: understand the problem, split it into manageable pieces, test the result, and improve what doesn't hold up.
 
