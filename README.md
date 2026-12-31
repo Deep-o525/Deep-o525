@@ -31,7 +31,7 @@ I enjoy understanding how things work beneath the surface — from data structur
 
 An interactive learning lab for sorting, searching, pathfinding and data structures, with step-by-step explanations and English/Hinglish learning content.
 
-\`React\` · \`JavaScript\` · \`Vite\`
+`React` · `JavaScript` · `Vite`
 
 [ SOURCE CODE ↗](https://github.com/Deep-o525/algovision) · [ LIVE PROJECT ↗](https://algovision-dusky.vercel.app)
 </td>
@@ -42,7 +42,7 @@ An interactive learning lab for sorting, searching, pathfinding and data structu
 
 A personal digital workshop featuring WebGL2 experiments, a sorting visualizer and a BFS lab. Built as a hands-on exploration of interactive web experiences.
 
-\`HTML\` · \`CSS\` · \`JavaScript\` · \`WebGL2\`
+`HTML` · `CSS` · `JavaScript` · `WebGL2`
 
 [ SOURCE CODE ↗](https://github.com/Deep-o525/deep-01-portfolio-) · [ OPEN PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
 </td>
@@ -55,7 +55,7 @@ A personal digital workshop featuring WebGL2 experiments, a sorting visualizer a
 
 A business-focused logistics website concept in progress, centred on presenting transport services clearly and making customer enquiries straightforward.
 
-\`React\` · \`Vite\` · \`CSS\`
+`React` · `Vite` · `CSS`
 
 [ PROJECT REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
 </td>
