@@ -1,9 +1,11 @@
 <div align="center">
   <img src="./assets/deep-signal.svg" width="100%" alt="DEEP. I build to understand." />
   <p>
-    <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO ↗</a>
-    &nbsp; &nbsp; <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN ↗</a>
-    &nbsp; &nbsp; <a href="mailto:deepchauhan0426@gmail.com">SAY HELLO ↗</a>
+    <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/icon-portfolio.svg" width="28" height="28" alt="Portfolio" /></a>
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="./assets/icon-linkedin.svg" width="28" height="28" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;
+    <a href="mailto:deepchauhan0426@gmail.com"><img src="./assets/icon-email.svg" width="28" height="28" alt="Email" /></a>
   </p>
 </div>
 
