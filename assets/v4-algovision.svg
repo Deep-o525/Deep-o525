@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-labelledby="t d">
+<title id="t">AlgoVision project panel</title><desc id="d">A pathfinding grid and algorithm step trace.</desc>
+<rect width="560" height="210" rx="14" fill="#111722"/><path d="M18 18H542V192H18Z" fill="none" stroke="#35445B"/>
+<text x="34" y="45" fill="#7DAAFF" font-family="monospace" font-size="12" letter-spacing="3">BUILD / 01 — ALGORITHM LAB</text>
+<text x="34" y="91" fill="#F2F5FA" font-family="Arial" font-size="34" font-weight="700">AlgoVision</text>
+<text x="34" y="121" fill="#A9B5C7" font-family="Arial" font-size="15">Make the algorithm visible.</text>
+<g transform="translate(360 38)" stroke="#33445D" fill="none">
+ <path d="M0 0H150V130H0Z"/><path d="M25 0V130M50 0V130M75 0V130M100 0V130M125 0V130M0 26H150M0 52H150M0 78H150M0 104H150"/>
+ <path d="M12 116L38 90L63 90L88 64L113 64L138 14" stroke="#6FA4FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="12" cy="116" r="6" fill="#E14D58" stroke="none"/><circle cx="138" cy="14" r="6" fill="#72D6B0" stroke="none"/>
+</g>
+<text x="34" y="174" fill="#E36B72" font-family="monospace" font-size="12" letter-spacing="2">SORT / SEARCH / PATHFIND</text>
+</svg>

@@ -1,122 +1,86 @@
-<!-- DEEP / ENGINEERING NOTEBOOK -->
+<!-- DEEP / V4 — BUILT WITH INTENT -->
 <div align="center">
+  <img src="./assets/v4-hero.svg" width="100%" alt="Deep Chauhan — DC engineering identity" />
+</div>
 
-<img src="./deep_chauhan_dc_triangle-2.gif" width="82" alt="DC monogram"/>
-
-<img src="./assets/hero.svg" width="100%" alt="Deep Chauhan — Software Engineering"/>
-
-<a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="https://img.shields.io/badge/PORTFOLIO-17191D?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="https://img.shields.io/badge/LINKEDIN-17191D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-&nbsp;
-<a href="https://github.com/Deep-o525"><img src="https://img.shields.io/badge/GITHUB-17191D?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-
+<div align="center">
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Deep-o525">GITHUB</a>
 </div>
 
 ---
 
-## 00 / PROFILE
+### 01 / THE ENGINEER
 
-I'm Deep Chauhan, an Information Technology student working towards software engineering.
+I'm **Deep Chauhan**, an Information Technology student working towards software engineering.
 
-I’m interested in the foundations behind reliable software: programming, data structures, problem solving, and understanding how the pieces of an application fit together.
-
-I prefer building something, testing what breaks, and improving it over claiming to know everything.
+I like understanding how things work under the surface — from data structures and algorithms to the systems that bring an application together. My approach is simple: learn the fundamentals, build something real, test it, and improve what doesn't work.
 
 ---
 
-## 01 / ENGINEERING SNAPSHOT
-
-<div align="center">
-
-<img src="./assets/stats.svg" width="100%" alt="Public GitHub account snapshot"/>
-
-<br/>
-
-<img src="./assets/languages.svg" width="100%" alt="Public repository language breakdown"/>
-
-</div>
-
-<sub>Account metrics are read from GitHub's public API. Language percentages represent code volume in public, non-fork, non-archived repositories — they are not a measure of proficiency.</sub>
-
----
-
-## 02 / SELECTED BUILDS
+### 02 / SELECTED BUILDS
 
 <table>
 <tr>
 <td width="50%" valign="top">
+  <img src="./assets/v4-algovision.svg" width="100%" alt="AlgoVision — algorithm learning lab" />
+  **AlgoVision**
 
-<img src="./assets/project-algovision.svg" width="100%" alt="AlgoVision project"/>
+  An interactive learning lab for sorting, searching, pathfinding and data structures. Includes step-by-step explanations and English/Hinglish learning content.
 
-**AlgoVision**
+  `React` · `JavaScript` · `Vite`
 
-An interactive space for learning algorithms through visual steps — sorting, searching, pathfinding and data structures, with English and Hinglish explanations.
-
-**React · JavaScript · Vite**
-
-[REPOSITORY ↗](https://github.com/Deep-o525/algovision) · [LIVE DEMO ↗](https://algovision-dusky.vercel.app)
-
+  [SOURCE ↗](https://github.com/Deep-o525/algovision) · [LIVE ↗](https://algovision-dusky.vercel.app)
 </td>
 <td width="50%" valign="top">
+  <img src="./assets/v4-portfolio.svg" width="100%" alt="DEEP — personal portfolio" />
+  **DEEP / Personal Portfolio**
 
-<img src="./assets/project-carriers.svg" width="100%" alt="SS Road Carriers project"/>
+  A custom-built personal portfolio featuring WebGL2 experiments, a sorting visualizer and a BFS lab. Built with AI assistance, with implementation and iteration led by me.
 
-**SS Road Carriers**
+  `HTML` · `CSS` · `JavaScript` · `WebGL2`
 
-A web project focused on presenting a transport business and its services through a clear digital experience.
-
-**Web development · React · Vite**
-
-[REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
-
+  [VISIT ↗](https://deep-o525.github.io/deep-01-portfolio-/)
 </td>
 </tr>
 </table>
 
+---
+
+### 03 / CURRENT WORKBENCH
+
 <div align="center">
-<img src="./assets/project-portfolio.svg" width="100%" alt="Personal portfolio project"/>
+  <img src="./assets/v4-workbench.svg" width="100%" alt="Current learning areas: C and C++, data structures and algorithms, JavaScript and React" />
 </div>
 
-**DEEP / Personal Portfolio**
-
-A personal space for documenting projects, experiments and the work behind them.
-
-[OPEN PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
+- **Programming:** C and C++ fundamentals
+- **Problem solving:** Data Structures & Algorithms
+- **Web engineering:** JavaScript and React
+- **Practice:** Building, debugging and improving small projects
 
 ---
 
-## 03 / CURRENT WORKBENCH
+### 04 / HOW I WORK
 
 <div align="center">
-<img src="./assets/focus.svg" width="100%" alt="Current engineering focus"/>
-</div>
 
-| AREA | CURRENT DIRECTION |
-|:--|:--|
-| Programming | C and C++ fundamentals |
-| Problem solving | Data Structures & Algorithms |
-| Web engineering | JavaScript and React |
-| Practice | Small experiments and practical projects |
+**UNDERSTAND → BUILD → TEST → REFINE**
 
----
+I value clear fundamentals, honest progress and useful projects over inflated skill lists.
 
-## 04 / CONTRIBUTION TRACE
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution activity"/>
 </div>
 
 ---
 
-## 05 / CONTACT
-
 <div align="center">
+  <a href="https://github.com/Deep-o525">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">Portfolio</a>
 
-**Interested in learning, building, and collaborating on useful software.**
-
-[GitHub](https://github.com/Deep-o525) · [LinkedIn](https://www.linkedin.com/in/deep-chauhan-660a0732a/) · [Portfolio](https://deep-o525.github.io/deep-01-portfolio-/)
-
-<sub>DEEP CHAUHAN / SOFTWARE ENGINEERING JOURNEY</sub>
-
+  <sub>DEEP CHAUHAN / SOFTWARE ENGINEERING JOURNEY</sub>
 </div>
