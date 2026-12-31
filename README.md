@@ -1,111 +1,114 @@
 <div align="center">
-  <img src="./assets/editorial-hero.svg" width="100%" alt="Deep Chauhan — personal engineering field notes" />
-  <br/>
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO</a>
-  &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN</a>
-  &nbsp; / &nbsp;
-  <a href="mailto:deepchauhan0426@gmail.com">EMAIL</a>
+  <img src="./assets/dc-signature.svg" width="100%" alt="Deep Chauhan — Build with understanding" />
+  <br/><br/>
+  <a href="https://deep-o525.github.io/deep-01-portfolio-/">PORTFOLIO</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/">LINKEDIN</a> &nbsp;·&nbsp;
+  <a href="mailto:deepchauhan0426@gmail.com">CONTACT</a>
 </div>
 
----
+## About
 
-## A little about me
+I'm **Deep Chauhan**, an Information Technology student in Pune, India, working towards software engineering.
 
-Hey, I'm **Deep Chauhan** — an Information Technology student in Pune, India, working towards becoming a software engineer.
+I enjoy turning concepts into working software — understanding the problem, exploring the trade-offs, implementing a solution and improving it through testing. I care about writing code I can explain, not just making something that looks finished.
 
-I'm interested in the parts of software that reward patience: understanding a problem, choosing a sensible approach, tracing a bug, and making the next version a little better.
-
-I don't want this profile to be a list of tools. I want it to show what I've tried, what I've learned, and what I can explain.
-
-## Things I've built
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/editorial-algovision.svg" width="100%" alt="AlgoVision project illustration" />
 
-**AlgoVision — interactive DSA learning**
+### AlgoVision
 
-A frontend learning app that makes algorithms easier to follow through visual, step-by-step execution.
+**An interactive way to learn data structures and algorithms.**
 
-- Sorting and searching visualizers
-- BFS, DFS, Dijkstra and A* pathfinding demos
+A frontend learning app with visual, step-by-step demonstrations of:
+
+- Sorting and searching algorithms
+- BFS, DFS, Dijkstra and A* pathfinding
 - Arrays, stacks, queues and linked lists
-- English and Hinglish learning support
+- Complexity notes, code examples and quizzes
+- English and Hinglish explanations
 
-**Built with:** React, JavaScript, Vite and CSS
+**Stack** · React · JavaScript · Vite · CSS
 
-[View source](https://github.com/Deep-o525/algovision) · [Try the app](https://algovision-dusky.vercel.app)
+[Explore the code](https://github.com/Deep-o525/algovision) · [Open the live app](https://algovision-dusky.vercel.app)
 
-<sub>V1 is frontend-only. Dijkstra currently uses a unit-cost grid; weighted cells are not part of this version.</sub>
 </td>
 <td width="50%" valign="top">
-<img src="./assets/editorial-portfolio.svg" width="100%" alt="DEEP personal portfolio illustration" />
 
-**DEEP — personal portfolio**
+### DEEP / Portfolio
 
-A personal web experience and a place to explore browser graphics and interactive learning ideas.
+**A personal web experience and interactive engineering playground.**
 
 - WebGL2 experiments
 - Sorting visualizer
 - Breadth-first search lab
-- Custom visual identity and responsive layout
+- Custom visual identity and responsive interface
 
-**Built with:** HTML, CSS, JavaScript and WebGL2
+**Stack** · HTML · CSS · JavaScript · WebGL2
 
-[View source](https://github.com/Deep-o525/deep-01-portfolio-) · [Visit portfolio](https://deep-o525.github.io/deep-01-portfolio-/)
+[Explore the code](https://github.com/Deep-o525/deep-01-portfolio-) · [Visit the portfolio](https://deep-o525.github.io/deep-01-portfolio-/)
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="./assets/editorial-carriers.svg" width="100%" alt="SS Road Carriers business website illustration" />
 
-**SS Road Carriers — business website**
+### SS Road Carriers
 
-A practical website project for a logistics business, with an emphasis on clear service information and easy customer enquiries.
+**A business website project for a logistics company.**
 
-**Direction:** responsive business interface, service presentation and enquiry flow.
+The goal is to make transport services easier to understand and customer enquiries easier to start, with a responsive and practical interface.
 
-[View repository](https://github.com/Deep-o525/ss-road-carriers)
+**Focus** · Service presentation · Responsive UI · Enquiry flow
+
+[Explore the repository](https://github.com/Deep-o525/ss-road-carriers)
 
 <sub>Work in progress.</sub>
+
 </td>
 <td width="50%" valign="top">
 
-### What I'm learning now
+### Daily Code
 
-- **C / C++** — strengthen programming fundamentals.
-- **Data structures & algorithms** — build problem-solving ability through practice.
-- **JavaScript** — get more confident with the language itself.
-- **React** — build clearer, maintainable interfaces.
-- **Git & GitHub** — learn collaboration and open-source workflows.
+A space for consistent programming practice and keeping a record of problem-solving progress.
+
+[Explore the repository](https://github.com/Deep-o525/Daily-code)
 
 </td>
 </tr>
 </table>
 
-## How I approach a build
+## Currently developing
 
-| Step | What it means |
-|:--|:--|
-| Understand | Break the problem down before reaching for a solution. |
-| Build | Make a small, clear first version. |
-| Test | Check expected behaviour and edge cases. |
-| Improve | Refactor, document and make the next change deliberately. |
+| Area | Focus |
+|---|---|
+| C / C++ | Stronger programming fundamentals |
+| Data structures & algorithms | Problem solving, complexity and implementation |
+| JavaScript | Language fundamentals and browser behaviour |
+| React | Component design and maintainable interfaces |
+| Open source | Reading unfamiliar code and making focused contributions |
+
+## Engineering principles
+
+- **Understand before implementing.** Read the problem and inspect the existing code.
+- **Keep changes explainable.** Prefer simple, focused solutions.
+- **Test the behaviour.** Check expected cases and edge cases.
+- **Document honestly.** State what works, what is limited and what is next.
 
 ## Open source
 
-I'm beginning to contribute to existing projects and learning the full workflow: reading unfamiliar code, reproducing an issue, discussing a fix, testing it and writing a useful pull request.
+I'm building experience with real-world contribution workflows: understanding an issue, reproducing it, tracing the relevant code, testing a focused change and explaining the result in a pull request.
 
-I'm exploring projects such as [RAGFlow](https://github.com/infiniflow/ragflow). I'll add merged contributions here when I have real work to show.
+I'm exploring [RAGFlow](https://github.com/infiniflow/ragflow). I'll add contribution links here as I complete meaningful work.
 
 ---
 
 <div align="center">
-  **Curiosity is the start. Consistent practice is the work.**
-  <br/><br/>
-  <a href="https://deep-o525.github.io/deep-01-portfolio-/">See what I'm building ↗</a>
-  <br/>
-  <sub>Deep Chauhan · DC / Engineering Field Notes</sub>
+
+**Learn deeply. Build deliberately. Improve continuously.**
+
+<a href="https://deep-o525.github.io/deep-01-portfolio-/">Explore my work ↗</a>
+
 </div>
