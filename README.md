@@ -41,7 +41,7 @@ An interactive learning app that makes data structures and algorithms easier to 
 
 **Built with:** React · JavaScript · Vite
 
-[VIEW SOURCE ↗](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [TRY THE LIVE APP ↗](https://algovision-dusky.vercel.app)
+[⌘ VIEW SOURCE](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [↗ LIVE APP](https://algovision-dusky.vercel.app)
 
 ---
 
@@ -59,7 +59,7 @@ My personal web experience, built around a custom visual identity and interactiv
 
 **Built with:** HTML · CSS · JavaScript · WebGL2
 
-[VIEW SOURCE ↗](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [VISIT PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
+[⌘ VIEW SOURCE](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [◎ VISIT PORTFOLIO](https://deep-o525.github.io/deep-01-portfolio-/)
 
 ---
 
@@ -71,7 +71,7 @@ My personal web experience, built around a custom visual identity and interactiv
 
 A logistics website project in planning and development. The goal is to present transport services clearly and make customer enquiries easier.
 
-[VIEW REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
+[⌘ VIEW REPOSITORY](https://github.com/Deep-o525/ss-road-carriers)
 
 ---
 
@@ -83,7 +83,7 @@ A logistics website project in planning and development. The goal is to present 
 
 A growing collection of programming exercises and problem-solving practice — a record of learning through repetition.
 
-[VIEW REPOSITORY ↗](https://github.com/Deep-o525/Daily-code)
+[⌘ VIEW REPOSITORY](https://github.com/Deep-o525/Daily-code)
 
 ## 03 / TOOLS ON MY WORKBENCH
 
