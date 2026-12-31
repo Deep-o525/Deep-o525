@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/stark-hero.svg" width="100%" alt="Deep Chauhan — Stark-inspired engineering identity" />
+  <img src="./assets/stark-hero.svg" width="100%" alt="Deep Chauhan — personal engineering identity" />
 </div>
 
 <div align="center">
@@ -16,7 +16,7 @@
 
 I'm **Deep Chauhan**, an Information Technology student working towards software engineering.
 
-I enjoy understanding how things work beneath the surface — from data structures and algorithms to the systems that bring an application together. I learn by building, testing, debugging and improving.
+I like understanding how things work beneath the surface — from data structures and algorithms to the systems that bring an application together. I learn by building, testing, debugging and improving, one step at a time.
 
 ## SELECTED BUILDS
 
@@ -38,11 +38,31 @@ An interactive learning lab for sorting, searching, pathfinding and data structu
 
 **02 / DEEP Portfolio**
 
-A personal digital workshop featuring WebGL2 experiments, a sorting visualizer and a BFS lab. Built with AI assistance, with implementation and iteration led by me.
+A personal digital workshop featuring WebGL2 experiments, a sorting visualizer and a BFS lab. Built and iterated as a hands-on learning project, with AI assistance.
 
 `HTML` · `CSS` · `JavaScript` · `WebGL2`
 
-[OPEN PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
+[VIEW SOURCE ↗](https://github.com/Deep-o525/deep-01-portfolio-) · [OPEN PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/project-ss-road-carriers.svg" width="100%" alt="SS Road Carriers project visual" />
+
+**03 / SS Road Carriers**
+
+A logistics-focused web project in progress, exploring how a business website can present transport services and make enquiries straightforward.
+
+`React` · `Vite` · `CSS`
+
+[VIEW REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
+</td>
+<td width="50%" valign="top">
+<img src="./assets/project-carriers.svg" width="100%" alt="Engineering workbench visual" />
+
+**BUILDING IN PUBLIC**
+
+Small iterations, practical experiments and lessons from turning ideas into working software. I prefer sharing what I have actually built and learned over listing things I have only tried once.
 </td>
 </tr>
 </table>
@@ -54,16 +74,17 @@ A personal digital workshop featuring WebGL2 experiments, a sorting visualizer a
 - **Programming:** C and C++ fundamentals
 - **Problem solving:** Data Structures & Algorithms
 - **Web engineering:** JavaScript and React
-- **Practice:** Building, debugging and improving real projects
+- **Workflow:** Git, GitHub, debugging and iterative development
 
-## GITHUB / ACTIVITY
+## OPEN SOURCE & CURRENT FOCUS
 
-<div align="center">
-  <img src="./assets/stats.svg" width="100%" alt="Live public GitHub account statistics" />
-  <img src="./assets/languages.svg" width="100%" alt="Programming language breakdown across public repositories" />
-  <br/>
-  <img src="https://raw.githubusercontent.com/Deep-o525/Deep-o525/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution activity snake animation" />
-</div>
+I'm working on strengthening my fundamentals and learning how to contribute meaningfully to real-world codebases.
+
+- Reading issues and understanding project contribution workflows.
+- Practising DSA and writing clearer, more maintainable code.
+- Exploring open-source projects, starting with RAGFlow.
+
+*I’ll add contribution highlights here as I complete and can link to real issues and pull requests.*
 
 ## TECH STACK
 
