@@ -12,7 +12,7 @@
 
 ---
 
-## Hey, I'm Deep.
+## 01 / A LITTLE ABOUT ME
 
 **IT student. Curious builder. Future software engineer.**
 
@@ -22,7 +22,7 @@ I’m currently strengthening my programming fundamentals, data structures and a
 
 > **Build with intent. Learn by doing. Keep it honest.**
 
-## Selected work
+## 02 / SELECTED WORK
 
 A few things I've been spending time on.
 
@@ -85,15 +85,17 @@ A growing collection of programming exercises and problem-solving practice — a
 
 [VIEW REPOSITORY ↗](https://github.com/Deep-o525/Daily-code)
 
-## Current toolkit & learning
+## 03 / TOOLS ON MY WORKBENCH
 
 <p>
+  <sub>LANGUAGES &nbsp; / &nbsp; BUILDING BLOCKS</sub><br/>
   <img src="https://img.shields.io/badge/C-171714?style=for-the-badge&logo=c&logoColor=ff8a5e" alt="C" />
   <img src="https://img.shields.io/badge/C++-171714?style=for-the-badge&logo=cplusplus&logoColor=ff8a5e" alt="C++" />
   <img src="https://img.shields.io/badge/JavaScript-171714?style=for-the-badge&logo=javascript&logoColor=ff8a5e" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-171714?style=for-the-badge&logo=react&logoColor=ff8a5e" alt="React" />
   <img src="https://img.shields.io/badge/Git-171714?style=for-the-badge&logo=git&logoColor=ff8a5e" alt="Git" />
 </p>
+<sub>LEARNING IN PUBLIC &nbsp; · &nbsp; IMPROVING ONE BUILD AT A TIME</sub>
 
 *Learning in progress — not a claim of mastery.*
 
@@ -102,15 +104,15 @@ A growing collection of programming exercises and problem-solving practice — a
 - Exploring how established open-source projects are structured.
 - Building practical interfaces and learning from each iteration.
 
-## How I approach a build
+## 04 / HOW I APPROACH A BUILD
 
-<img src="./assets/build-loop.svg" width="100%" alt="Understand, break it down, build and test, improve." />
+<p align="center"><img src="./assets/build-loop.svg" width="100%" alt="Understand, break it down, build and test, improve." /></p>
 
 I try to keep the process simple: understand the problem, split it into manageable pieces, test the result, and improve what doesn't hold up.
 
 **The goal isn't just to make it work. It's to know why it works.**
 
-## Currently exploring
+## 05 / CURRENTLY EXPLORING
 
 Open-source workflows and project structure, including [RAGFlow](https://github.com/infiniflow/ragflow).
 
