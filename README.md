@@ -1,87 +1,114 @@
 <div align="center">
   <img src="./assets/deep-signal.svg" width="100%" alt="DEEP. I build to understand." />
   <p>
-    <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/icon-portfolio.svg" width="28" height="28" alt="Portfolio" /></a>
-    &nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="./assets/icon-linkedin.svg" width="28" height="28" alt="LinkedIn" /></a>
-    &nbsp;&nbsp;
-    <a href="mailto:deepchauhan0426@gmail.com"><img src="./assets/icon-email.svg" width="28" height="28" alt="Email" /></a>
+    <a href="https://deep-o525.github.io/deep-01-portfolio-/"><img src="./assets/icon-portfolio.svg" width="34" height="34" alt="Portfolio" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/deep-chauhan-660a0732a/"><img src="./assets/icon-linkedin.svg" width="34" height="34" alt="LinkedIn" /></a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="mailto:deepchauhan0426@gmail.com"><img src="./assets/icon-email.svg" width="34" height="34" alt="Email" /></a>
   </p>
+  <sub>PORTFOLIO &nbsp; · &nbsp; LINKEDIN &nbsp; · &nbsp; EMAIL</sub>
 </div>
 
 ---
 
-## The person behind the commits
+## Hey, I'm Deep.
 
-I'm Deep Chauhan, an Information Technology student in Pune, India, working towards software engineering.
+**IT student. Curious builder. Future software engineer.**
 
-I’m interested in how software works, not just how it looks. I enjoy breaking a problem into smaller parts, understanding the logic, and turning that understanding into something people can use.
+I'm based in Pune, India. I enjoy understanding how things work, turning ideas into usable software, and improving a solution until the logic makes sense — not just the screen.
 
-**My rule:** if I build it, I should be able to explain it.
+I’m currently strengthening my programming fundamentals, data structures and algorithms, and front-end engineering. I prefer building things I can explain over collecting tools I barely understand.
 
-## Selected work / 2026
+> **Build with intent. Learn by doing. Keep it honest.**
 
-### 01 — AlgoVision
-**Making algorithms easier to see, understand and explore.**
+## Selected work
 
-An interactive learning app with step-by-step visual demonstrations of sorting, searching, data structures and pathfinding. Includes short explanations and English / Hinglish learning content.
+A few things I've been spending time on.
 
-`React` `JavaScript` `Vite`
+<p align="center">
+  <img src="./assets/work-algovision.svg" width="100%" alt="AlgoVision — See the logic. Follow every step." />
+</p>
 
-[EXPLORE SOURCE ↗](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [OPEN LIVE APP ↗](https://algovision-dusky.vercel.app)
+### 01 / AlgoVision
 
----
+An interactive learning app that makes data structures and algorithms easier to explore through visual, step-by-step demonstrations.
 
-### 02 — DEEP / Portfolio
-**A personal web experience with experiments under the surface.**
+- Sorting and searching visualizations
+- Graph traversal and pathfinding
+- Arrays, stacks, queues and linked lists
+- English and Hinglish explanations
 
-A custom-designed portfolio featuring WebGL2 experiments, a sorting visualizer and a breadth-first search lab.
+**Built with:** React · JavaScript · Vite
 
-`HTML` `CSS` `JavaScript` `WebGL2`
-
-[EXPLORE SOURCE ↗](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [VISIT WEBSITE ↗](https://deep-o525.github.io/deep-01-portfolio-/)
-
----
-
-### 03 — SS Road Carriers
-**A practical digital presence for a transport business.**
-
-A logistics website project in planning and development, with a focus on clear service information and simpler customer enquiries.
-
-[VIEW PROJECT REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
+[VIEW SOURCE ↗](https://github.com/Deep-o525/algovision) &nbsp; · &nbsp; [TRY THE LIVE APP ↗](https://algovision-dusky.vercel.app)
 
 ---
 
-### 04 — Daily Code
-**Small problems. Consistent practice.**
+<p align="center">
+  <img src="./assets/work-portfolio.svg" width="100%" alt="DEEP Portfolio — A personal space for design and code." />
+</p>
 
-A growing collection of programming exercises and problem-solving practice.
+### 02 / DEEP — Portfolio
 
-[VIEW PRACTICE LOG ↗](https://github.com/Deep-o525/Daily-code)
+My personal web experience, built around a custom visual identity and interactive browser experiments.
 
-## On my workbench
+- WebGL2 experiments
+- Sorting visualizer and breadth-first search lab
+- Responsive interface and custom visual design
 
-| Learning | Current focus |
-|:--|:--|
-| C / C++ | Fundamentals, implementation |
-| Data structures & algorithms | Problem solving, complexity |
-| JavaScript | Language fundamentals, browser APIs |
-| React | Components, interface architecture |
-| Open source | Reading code, tracing issues, focused fixes |
+**Built with:** HTML · CSS · JavaScript · WebGL2
 
-## Principles I try to follow
+[VIEW SOURCE ↗](https://github.com/Deep-o525/deep-01-portfolio-) &nbsp; · &nbsp; [VISIT PORTFOLIO ↗](https://deep-o525.github.io/deep-01-portfolio-/)
 
-- Understand first. Implement second.
-- Prefer readable code over clever shortcuts.
-- Test edge cases, not just the happy path.
-- Be transparent about what works and what is still in progress.
+---
 
-## Outside my own code
+<p align="center">
+  <img src="./assets/work-carriers.svg" width="100%" alt="SS Road Carriers — Making transport information easier to reach." />
+</p>
 
-Currently learning how established open-source projects are structured and exploring [RAGFlow](https://github.com/infiniflow/ragflow).
+### 03 / SS Road Carriers
+
+A logistics website project in planning and development. The goal is to present transport services clearly and make customer enquiries easier.
+
+[VIEW REPOSITORY ↗](https://github.com/Deep-o525/ss-road-carriers)
+
+---
+
+<p align="center">
+  <img src="./assets/work-dailycode.svg" width="100%" alt="Daily Code — One problem at a time." />
+</p>
+
+### 04 / Daily Code
+
+A growing collection of programming exercises and problem-solving practice — a record of learning through repetition.
+
+[VIEW REPOSITORY ↗](https://github.com/Deep-o525/Daily-code)
+
+## What I'm working on
+
+<kbd>C</kbd> <kbd>C++</kbd> <kbd>DSA</kbd> <kbd>JavaScript</kbd> <kbd>React</kbd> <kbd>Git</kbd> <kbd>Open Source</kbd>
+
+- Improving problem-solving and implementation skills.
+- Learning to write readable, testable code.
+- Exploring how established open-source projects are structured.
+- Building practical interfaces and learning from each iteration.
+
+## A few principles
+
+| 01 | Understand the problem before writing the solution. |
+|:--:|:--|
+| 02 | Make code readable enough to explain. |
+| 03 | Test edge cases, not only the happy path. |
+| 04 | Be clear about what is finished and what is still in progress. |
+
+## Currently exploring
+
+Open-source workflows and project structure, including [RAGFlow](https://github.com/infiniflow/ragflow).
 
 ---
 
 <div align="center">
-  <sub>NOT FINISHED. NOT STANDING STILL.</sub>
+  <h3>Still learning. Still building.</h3>
+  <sub>Thanks for stopping by — take a look around.</sub>
 </div>
